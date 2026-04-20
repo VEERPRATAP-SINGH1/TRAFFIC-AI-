@@ -1,0 +1,49 @@
+/* src/index.css — Global styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-900: #0A0E1A;
+  --surface-800: #0F1525;
+  --surface-700: #161D33;
+  --signal-red:    #FF3B30;
+  --signal-yellow: #FF9F0A;
+  --signal-green:  #34C759;
+  --accent-cyan:   #00D4FF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--surface-900);
+  color: #E5E9F0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface-800); }
+::-webkit-scrollbar-thumb { background: #2A3555; border-radius: 3px; }
+
+/* Signal glow utilities */
+.glow-green  { box-shadow: 0 0 18px 4px rgba(52,199,89,0.45); }
+.glow-red    { box-shadow: 0 0 18px 4px rgba(255,59,48,0.45); }
+.glow-yellow { box-shadow: 0 0 18px 4px rgba(255,159,10,0.45); }
+
+/* Density bar fill animation */
+.density-fill { transition: width 0.6s cubic-bezier(0.4,0,0.2,1); }
+
+/* Grid scanline overlay */
+.scanline::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: repeating-linear-gradient(
+    0deg, transparent, transparent 2px,
+    rgba(0,0,0,0.04) 2px, rgba(0,0,0,0.04) 4px
+  );
+  pointer-events: none;
+}

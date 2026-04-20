@@ -1,0 +1,45 @@
+{
+  "api_base": "http://localhost:8000",
+  "cameras": [
+    {
+      "camera_id": "CAM-CHD-001-N",
+      "stream_url": "rtsp://192.168.10.11:554/live/stream1",
+      "intersection_id": "CHD-001",
+      "lanes": ["N", "S"],
+      "fps": 5.0,
+      "capacity": 22
+    },
+    {
+      "camera_id": "CAM-CHD-001-E",
+      "stream_url": "rtsp://192.168.10.12:554/live/stream1",
+      "intersection_id": "CHD-001",
+      "lanes": ["E", "W"],
+      "fps": 5.0,
+      "capacity": 22
+    },
+    {
+      "camera_id": "CAM-CHD-002-N",
+      "stream_url": "rtsp://192.168.10.21:554/live/stream1",
+      "intersection_id": "CHD-002",
+      "lanes": ["N", "S", "E", "W"],
+      "fps": 5.0,
+      "capacity": 18
+    },
+    {
+      "camera_id": "CAM-CHD-003-N",
+      "stream_url": "rtsp://192.168.10.31:554/live/stream1",
+      "intersection_id": "CHD-003",
+      "lanes": ["N", "S", "E", "W"],
+      "fps": 5.0,
+      "capacity": 20
+    },
+    {
+      "camera_id": "CAM-CHD-004-N",
+      "stream_url": "rtsp://192.168.10.41:554/live/stream1",
+      "intersection_id": "CHD-004",
+      "lanes": ["N", "S", "E", "W"],
+      "fps": 5.0,
+      "capacity": 25
+    }
+  ]
+}
